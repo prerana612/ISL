@@ -1,0 +1,18 @@
+# Backend API dependencies
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.3
+
+# Machine Learning dependencies
+# Note: TensorFlow 2.15.0 and protobuf 4.25.8 are required for MediaPipe compatibility
+# TensorFlow.js conversion requires different versions (see MODEL_CONVERSION.md)
+numpy>=1.26.3
+tensorflow==2.15.0
+protobuf==4.25.8
+scikit-learn>=1.3.2
+mediapipe>=0.10.9
+opencv-python>=4.9.0.80
+
+# TensorFlow.js is NOT installed due to dependency conflicts with MediaPipe
+# See MODEL_CONVERSION.md for conversion instructions
+# tensorflowjs>=4.15.0  # Requires protobuf>=5.28.0, conflicts with MediaPipe
